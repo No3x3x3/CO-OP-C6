@@ -1,0 +1,8 @@
+name=esp_hosted
+major=3
+minor=1
+patch=0
+version=3.1.0
+source=https://github.com/espressif/esp-hosted-mcu.git
+tag=v3.1.0
+git_rev=235aca95b52e3501b55eeb610b0275d288edc8c2

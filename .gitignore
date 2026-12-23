@@ -1,0 +1,13 @@
+build_c6/
+build_host/
+build/
+dist/
+sdkconfig
+sdkconfig.old
+sdkconfig.*
+!sdkconfig.defaults
+managed_components/
+dependencies.lock
+.directory
+__pycache__/
+releases/

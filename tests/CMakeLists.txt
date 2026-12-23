@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(co_op_c6_host_tests NONE)
+enable_testing()
+find_package(Python3 REQUIRED COMPONENTS Interpreter)
+foreach(t partitions boards manifest)
+  add_test(NAME ${t} COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/test_${t}.py)
+endforeach()
