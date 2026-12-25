@@ -1,4 +1,4 @@
-# RGBarbar / LEDBrain: 24/7 mains, low latency, 4 MB flash, Wi-Fi 6 STA+SoftAP, BT off
+# JC-ESP32P4-M3-DEV: 24/7 mains, low latency, 4 MB flash, Wi-Fi 6 STA+SoftAP, BT off
 # Strapping pins GPIO4/5/8/9/15 are not touched by this firmware.
 CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
 CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions_4mb_ota.csv"

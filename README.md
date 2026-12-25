@@ -11,7 +11,7 @@ IEEE 802.15.4 and Network Split (lwIP on C6) are disabled in all profiles; Slave
 |---|---:|---:|---|---|---|---|---:|---:|
 | `waveshare_p4_wifi6_devkit` | `3.1.0` | 8 MB | STA+SoftAP | yes (VHCI/SDIO) | off | 4128768 B | 1429792 B | 2635.7 KB (65.4%) |
 | `m5stack_tab5` | `3.1.0` | 4 MB | STA (+SoftAP code*) | yes (VHCI/SDIO) | on (modem sleep) | 2031616 B | 1363056 B | 652.9 KB (32.9%) |
-| `rgbarbar_p4_c6` | `3.1.0` | 4 MB | STA+SoftAP, IRAM opt | off | off | 2031616 B | 1087088 B | 922.4 KB (46.5%) |
+| `jc_esp32p4_m3_dev` | `3.1.0` | 4 MB | STA+SoftAP, IRAM opt | off | off | 2031616 B | 1087088 B | 922.4 KB (46.5%) |
 
 *\*SoftAP code stays linked as required by `esp_hosted` CP.*
 

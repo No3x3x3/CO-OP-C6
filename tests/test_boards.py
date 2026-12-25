@@ -48,8 +48,8 @@ class T(unittest.TestCase):
         self.assertTrue(on(d, "CONFIG_PM_ENABLE"))
         self.assertTrue(on(d, "CONFIG_ESP_HOSTED_CP_FEAT_BT"))
         self.assertTrue(on(d, "CONFIG_ESP_WIFI_SOFTAP_SUPPORT"))  # required by esp_hosted CP link
-    def test_rgbarbar(self):
-        d = merged("rgbarbar_p4_c6")
+    def test_jc_esp32p4_m3_dev(self):
+        d = merged("jc_esp32p4_m3_dev")
         self.assertTrue(on(d, "CONFIG_COMPILER_OPTIMIZATION_SIZE"))
         self.assertTrue(on(d, "CONFIG_ESP_WIFI_SOFTAP_SUPPORT"))
         self.assertTrue(on(d, "CONFIG_ESP_WIFI_IRAM_OPT"))

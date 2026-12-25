@@ -2,7 +2,7 @@
 # Usage: scripts/smoke_wokwi.sh <profile>|all   (needs WOKWI_CLI_TOKEN). Logs in build_c6/wokwi/<profile>/serial.log
 set -uo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"; cd "$ROOT"
-PROFILES=(waveshare_p4_wifi6_devkit m5stack_tab5 rgbarbar_p4_c6)
+PROFILES=(waveshare_p4_wifi6_devkit m5stack_tab5 jc_esp32p4_m3_dev)
 [[ "$1" == all ]] && list=("${PROFILES[@]}") || list=("$1")
 rc=0
 for p in "${list[@]}"; do

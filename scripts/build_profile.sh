@@ -3,7 +3,7 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
-PROFILES=(waveshare_p4_wifi6_devkit m5stack_tab5 rgbarbar_p4_c6)
+PROFILES=(waveshare_p4_wifi6_devkit m5stack_tab5 jc_esp32p4_m3_dev)
 [[ $# -eq 1 ]] || { echo "usage: $0 <profile>|all (${PROFILES[*]})"; exit 2; }
 [[ -n "${IDF_PATH:-}" ]] || { echo "IDF_PATH not set: source ESP-IDF export.sh first"; exit 2; }
 export IDF_TARGET=esp32c6

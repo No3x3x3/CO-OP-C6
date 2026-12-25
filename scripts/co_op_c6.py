@@ -5,7 +5,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROFILES = {
     "waveshare_p4_wifi6_devkit": {"flash_mb": 8, "csv": "partitions_8mb_ota.csv"},
     "m5stack_tab5":              {"flash_mb": 4, "csv": "partitions_4mb_ota.csv"},
-    "rgbarbar_p4_c6":            {"flash_mb": 4, "csv": "partitions_4mb_ota.csv"},
+    "jc_esp32p4_m3_dev":            {"flash_mb": 4, "csv": "partitions_4mb_ota.csv"},
 }
 OTA_NAME_RE = re.compile(r"^esp_hosted_c6_([a-z0-9_]+)_v(\d+)\.(\d+)\.(\d+)\.bin$")
 SHA_RE = re.compile(r"^[0-9a-f]{64}$")
